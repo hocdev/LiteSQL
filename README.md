@@ -196,31 +196,6 @@ MaxMemory=0               # Giới hạn RAM tối đa (MB), 0 = không giới h
 
 ---
 
-## 🔨 Hướng dẫn biên dịch từ mã nguồn (Build from Source)
-
-### Điều kiện tiên quyết
-- [Rust & Cargo](https://rustup.rs/) (khuyến nghị phiên bản 1.80 trở lên)
-- Windows SDK & MSVC Build Tools (Visual Studio C++ build tools)
-
-### Các bước thực hiện
-
-```powershell
-# 1. Clone kho mã nguồn
-git clone https://github.com/hocdev/LiteSQL.git
-cd LiteSQL/litesql-rust
-
-# 2. Kiểm tra biên dịch mã nguồn
-cargo check
-
-# 3. Build bản phát hành tối ưu
-cargo build --release
-
-# File thực thi đầu ra sẽ nằm tại:
-# target/release/LiteSQL.exe
-```
-
----
-
 ## 🔧 Xử lý sự cố thường gặp (Troubleshooting)
 
 ### 1. `[DBNETLIB][ConnectionOpen (Connect()).]SQL Server 不存在或拒绝访问。`
